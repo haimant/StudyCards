@@ -7,13 +7,13 @@ StudyCards turns your lecture notes into exam-style [Anki](https://apps.ankiweb.
 - the main idea of each important derivation
 - "why" and "what happens if" questions, limiting cases and typical values
 
-The maths is real LaTeX, which Anki shows with its built-in MathJax. I built it to study for the theoretical cosmology and physics exams in my MSc, but it works for any subject.
+The maths is real LaTeX, which Anki shows with its built-in MathJax. It works for any subject with PDF notes.
 
-## Example card
+## What a card looks like
 
-> **Q:** How does the magnitude of the three-momentum of a free-falling particle scale in an FRW universe?
-> **A:** It redshifts as \(a^{-1}\). Since \(p^\alpha = m u^\alpha\), the three-momentum falls as \(a^{-1}\), and the same holds for photons.
-> *FRW, p. 1-7*
+> **Q:** What does the parameter \(k\) mean in a metric, and what values can it take?
+> **A:** *(the answer, with its equations in LaTeX)*
+> *source: notes.pdf, p. 1-8*
 
 ## Setup
 
